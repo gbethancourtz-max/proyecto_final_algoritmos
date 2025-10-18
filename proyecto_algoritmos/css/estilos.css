@@ -1,0 +1,174 @@
+/* ========== FUENTE GENERAL Y FONDO ========== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #e0f7fa; /* celeste pastel */
+    margin: 0;
+    padding: 0;
+    color: #4a4a4a;
+}
+
+/* Aplica tipografía a todo tipo de texto de formulario y botones */
+input, textarea, select, button, label {
+    font-family: 'Poppins', sans-serif;
+    color: #4a4a4a;
+}
+
+/* ========== TÍTULOS ========== */
+h1, h2, h3, h4, h5 {
+    font-family: 'Poppins', cursive, sans-serif;
+    color: #ba68c8; /* lila suave */
+    margin-top: 0;
+}
+
+h1.titulo {
+    text-align: center;
+    font-size: 48px;
+    background: linear-gradient(90deg, #f8bbd0, #d1b3f7, #a3d5f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 1px 1px 6px rgba(209, 179, 247, 0.3);
+    padding: 40px 0 10px;
+}
+
+/* ========== CONTENEDORES Y TARJETAS ========== */
+.tarea, form {
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 600px;
+    border-radius: 20px;
+    box-shadow: 0 6px 12px rgba(163, 213, 247, 0.2);
+    transition: transform 0.2s ease;
+}
+
+.tarea:hover {
+    transform: scale(1.02);
+}
+
+.tarea h3 {
+    color: #6a1b9a; /* lila más fuerte */
+}
+
+.tarea p {
+    font-size: 14px;
+}
+
+/* ========== FORMULARIOS ========== */
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #4a4a4a;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="date"],
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    background-color: #fde9f2; /* rosa muy claro */
+    margin-bottom: 10px;
+    font-family: 'Poppins', sans-serif;
+    color: #4a4a4a;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    background-color: #f8bbd0;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 20px;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(248, 187, 208, 0.4);
+    font-family: 'Poppins', sans-serif;
+}
+
+form button:hover {
+    background-color: #f48fb1;
+    transform: scale(1.05);
+}
+
+/* ========== BOTONES GENERALES ========== */
+.btn {
+    background-color: #f8bbd0; /* rosa pastel */
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 4px 8px rgba(248, 187, 208, 0.3);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin: 5px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.btn:hover {
+    background-color: #f48fb1;
+    transform: scale(1.05);
+}
+
+/* ========== BOTÓN ELIMINAR ========== */
+.btn.eliminar {
+    background-color: #e57373; /* rojo rosado */
+}
+
+.btn.eliminar:hover {
+    background-color: #ef5350;
+}
+
+/* ========== CONTENEDOR PARA BOTONES GUARDAR Y CANCELAR ========== */
+.botones {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px; /* espacio entre botones */
+    justify-content: flex-start;
+}
+
+.botones button {
+    flex: 1; /* ancho igual para ambos */
+}
+.btn.guardar {
+    background-color: #f8bbd0; /* rosa pastel */
+    color: white;
+    box-shadow: 0 4px 8px rgba(248, 187, 208, 0.4);
+}
+
+.btn.guardar:hover {
+    background-color: #f48fb1;
+    transform: scale(1.05);
+}
+
+.btn.cancelar {
+    background-color: #a3d5f7; /* celeste pastel */
+    color: white;
+    box-shadow: 0 4px 8px rgba(163, 213, 247, 0.4);
+}
+
+.btn.cancelar:hover {
+    background-color: #7bb9e6;
+    transform: scale(1.05);
+}
+
+/* Para que los botones estén lado a lado con separación */
+.botones {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    justify-content: flex-start; /* o center si prefieres */
+}

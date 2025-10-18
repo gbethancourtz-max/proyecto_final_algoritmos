@@ -1,0 +1,1 @@
+<? Php session_start(); Si (! isset($_SESSION['usuario'])) { header("Location: indios.php"); salida; } ¿A? > <div style="background:#f0f0f0; acolchado:10px; text-align:right;"> Bienvenido, <? php echo htmlspecialchars($_SESSION['usuario'); ? > | <a href="perfil.php">Perfil</a> | <a href="logout.php">Cerrar sesión</a> </div>
